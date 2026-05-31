@@ -1,4 +1,4 @@
-# EDUTEXT — Affordable New & Used College Textbooks Online
+# EDUTEXT - Affordable New & Used College Textbooks Online
 
 EDUTEXT is an independent online textbook store based in Mission Hills, California, serving students, parents, and readers across the United States.
 
